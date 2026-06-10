@@ -1,0 +1,6 @@
+id=p9-5400-my-lte
+name=Google Pixel 9 MY LTE Optimization
+version=1
+versionCode=6767
+author=Sam Sam
+description=Add 6CA DL and 2CA UL CA for Malaysia Telco using lte_400907661
