@@ -5,7 +5,7 @@ A KernelSU / Magisk module for enabling enhanced LTE Carrier Aggregation on Goog
 This module is mainly intended for Malaysia telco usage and aims to unlock:
 
 * LTE DL CA up to **6xCA**
-* LTE UL CA up to **2xCA**
+* LTE UL CA up to **3xCA**
 * Modified LTE UE capability combo for `lte_400907661`
 
 ## What This Module Does
@@ -36,11 +36,12 @@ Observed working behaviour:
 
 * **5xCA DL** works normally
 * **2xCA UL** works normally
+* **3xCA UL** is not yet activated on RAN
 * 6xCA support is added in the UE capability combo, but actual activation depends on whether the network supports and schedules it
 
 Modified combo reference and screenshots:
 
-[UECaps modified combo reference](https://uecaps.hennes.xyz/view/multi/?id=db05425b-5009-48f4-9cca-03d8cc8e3ee2)
+[UECaps modified combo reference](https://uecapability.smartphonecombo.it/view/multi/?id=badffe54-99be-4d3b-97a3-3e88873d724c)
 
 The below speedtest performed with Singtel hi! Prepaid and roam on CelcomDigi (502 16)
 <p align="center">
